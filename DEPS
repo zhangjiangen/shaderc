@@ -11,7 +11,7 @@ vars = {
   'googletest_revision': 'd8a8cd5ba501883131dfe41e39ee33759371b6e0',
   're2_revision': '2da0056814cf180480a19f5cf811e7e1c054bf6d',
   'spirv_headers_revision': 'fb7d5ab23313c09950e95d55d88366a2ce6f40c6',
-  'spirv_tools_revision': 'ce46482db7ab3ea9c52fce832d27ca40b14f8e87',
+  'spirv_tools_revision': '4032a7e10e840871c64604f0cf81f499ea248ce1',
 }
 
 deps = {
